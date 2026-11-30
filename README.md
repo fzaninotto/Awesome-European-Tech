@@ -152,6 +152,7 @@ Any contributions you make are **greatly appreciated**, please refer to the [con
 - [TeleGuard](https://www.teleguard.com) 🇨🇭 - Encrypted messaging and calls.
 - [Threema](https://www.threema.ch) 🇨🇭 - End-to-end encrypted messaging for privacy.
 - [Wire](https://wire.com/) 🇨🇭 - Secure enterprise communication platform.
+- [Cygnable](https://cygnable.com/) 🇫🇷 - Electronic signature service (eIDAS) with SMS code, sealed PDF and proof certificate, hosted in France.
 
 ### Crowdfunding Platforms
 - [WhyDonate](https://whydonate.com) 🇳🇱 - Raise Money for Charity and Individuals for free.
